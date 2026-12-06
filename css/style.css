@@ -1,0 +1,148 @@
+/* Shared styles for the furniture storefront. */
+:root {
+  --ink: #252a28;
+  --muted: #626b65;
+  --accent: #416b58;
+  --accent-dark: #2e5140;
+  --cream: #f4f2eb;
+  --line: #e1e6df;
+}
+
+body {
+  color: var(--ink);
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+
+img { max-width: 100%; height: auto; }
+a { color: var(--accent); }
+a:hover { color: var(--accent-dark); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 3px solid #b58c55;
+  outline-offset: 3px;
+}
+h1, h2, h3, h4, h5 { color: var(--ink); line-height: 1.2; }
+h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; }
+p { color: var(--muted); }
+.layout_padding { padding: 80px 0; }
+
+/* Navigation */
+.header_section { background: #263a30; }
+.header_section .navbar { padding: 18px 0; background: #263a30 !important; }
+.logo { display: inline-block; margin-right: 40px; }
+.logo img { width: 60px; }
+.navbar-nav .nav-link { color: #eef4ef !important; font-weight: 600; padding: 10px 16px !important; }
+.navbar-nav .nav-link:hover { color: #c8dfce !important; }
+.navbar-light .navbar-toggler { border-color: rgba(255,255,255,.5); }
+.navbar-light .navbar-toggler-icon { filter: invert(1); }
+.search_icon ul, .footer_section ul { list-style: none; margin: 0; padding: 0; }
+.search_icon ul { display: flex; align-items: center; gap: 22px; }
+.search_icon img { max-width: 22px; max-height: 22px; }
+
+/* Main content */
+.banner_section { background: var(--cream); }
+.banner_section .row, .about_section .row, .newsletter_section .row { align-items: center; }
+.banner_taital { font-size: clamp(3rem, 6vw, 5.5rem); letter-spacing: -0.04em; margin-bottom: 24px; }
+.banner_text, .about_text, .design_text { max-width: 490px; margin-bottom: 28px; }
+.image_1, .image_2, .imgage_6 { text-align: center; }
+.image_1 img, .imgage_6 img { width: 100%; }
+.image_2 img { max-height: 440px; object-fit: contain; }
+.about_taital, .design_taital, .newsletter_taital, .contact_taital { margin-bottom: 20px; }
+.about_section_2, .contact_section_2 { width: 100%; }
+.design_section { background: #f8f9f6; }
+.design_section_2 { margin-top: 35px; }
+.box_main { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 24px; margin-bottom: 30px; text-align: center; height: calc(100% - 30px); }
+.chair_text { color: var(--ink); font-weight: 600; margin-bottom: 15px; }
+.image_3 { height: 220px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+.image_3 img { max-height: 100%; object-fit: contain; }
+.newsletter_section { background: #e9efe8; }
+.newsletter_taital { max-width: 450px; }
+
+.contact_bt a, .readmore_bt a, .read_bt a, .buy_bt a, .subscribe_bt a, .send_bt input {
+  display: inline-block;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 12px 26px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.contact_bt a:hover, .readmore_bt a:hover, .read_bt a:hover, .buy_bt a:hover, .subscribe_bt a:hover, .send_bt input:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+.carousel-control-prev, .carousel-control-next {
+  position: static;
+  display: inline-flex;
+  width: auto;
+  margin: 24px 8px 0 0;
+  padding: 7px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  opacity: 1;
+  font-weight: 600;
+}
+.carousel-control-prev:hover, .carousel-control-next:hover { color: #fff; background: var(--accent); }
+.carousel > .carousel-control-prev { margin-left: max(15px, calc((100% - 1110px) / 2)); }
+.carousel-control-prev i, .carousel-control-next i { font-size: 14px !important; font-style: normal; }
+
+/* Forms and membership cards */
+.mail_text, .massage-bt {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccd5ce;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+}
+.massage-bt { resize: vertical; }
+.map-responsive iframe { display: block; max-width: 100%; border: 0; }
+.orderform { padding: 60px 15px; }
+.card { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 30px; }
+.card-body { padding: 30px; }
+.card-title { font-size: 1.6rem; font-weight: 700; }
+.container-fluid > .row { max-width: 1140px; margin: 0 auto; }
+
+/* Footer */
+.footer_section { background: #263a30; color: #eef4ef; padding: 55px 0 35px; }
+.footer_section h1, .footer_section h2, .footer_section p, .footer_section a { color: #eef4ef; }
+.footer_section a:hover { color: #c8dfce; text-decoration: underline; }
+.footer_location_text { border-bottom: 1px solid rgba(255,255,255,.2); margin-bottom: 35px; padding-bottom: 25px; }
+.footer_location_text ul { display: flex; flex-wrap: wrap; gap: 15px 35px; }
+.footer_location_text img { max-width: 20px; max-height: 20px; margin-right: 10px; }
+.useful_text { font-size: 1.15rem; font-weight: 700; margin-bottom: 18px; }
+.footer_menu li { margin-bottom: 7px; }
+#social { display: flex; gap: 8px; }
+.smGlobalBtn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; text-decoration: none !important; }
+.smGlobalBtn::before { font-family: FontAwesome; }
+.facebookBtn::before { content: "\f09a"; }
+.twitterBtn::before { content: "\f099"; }
+.googleplusBtn::before { content: "\f0d5"; }
+.linkedinBtn::before { content: "\f0e1"; }
+.footer_section .row > div { margin-bottom: 20px; }
+.copyright_section { background: #1d2c24; padding: 14px 0; text-align: center; }
+.copyright_text { color: #dce7df; margin: 0; font-size: .9rem; }
+.copyright_text a { color: #fff; }
+
+@media (max-width: 991.98px) {
+  .header_section .navbar { padding-left: 15px; padding-right: 15px; }
+  .navbar-collapse { padding-top: 15px; }
+  .navbar-nav .nav-link { padding-left: 0 !important; }
+  .search_icon ul { padding: 10px 0; }
+}
+@media (max-width: 767.98px) {
+  .layout_padding { padding: 55px 0; }
+  .banner_taital { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .image_1, .image_2, .imgage_6 { margin: 25px 0; }
+  .image_2 img { max-height: 300px; }
+  .map_main { margin-top: 30px; }
+  .footer_location_text ul { flex-direction: column; gap: 12px; }
+}
