@@ -1,3 +1,2 @@
-This was a demonstration of a SQL database integration with PHP.
-UI/UX may looks sluggish purely because this project was a groudwork for Database integration as it doesn't include fancy features.
-Used bootstraps for UI/UX.
+A PHP website connected to a MySQL database, using a furniture store as the example, with a purchase form, a contact form and an admin panel to view and manage the data. 
+It was a self-test of database integration rather than a client job.
